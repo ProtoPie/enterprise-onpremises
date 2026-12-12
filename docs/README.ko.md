@@ -342,7 +342,7 @@ sudo vi docker-compose.yml
 
 ```
 web:
-image: protopie/enterprise-onpremises:web-9.20.0 => image: protopie/enterprise-onpremises:web-16.6.1
+image: protopie/enterprise-onpremises:web-9.20.0 => image: protopie/enterprise-onpremises:web-16.6.2
 
 api:
 image: protopie/enterprise-onpremises:api-9.20.0 => image: protopie/enterprise-onpremises:api-16.6.2
@@ -424,12 +424,12 @@ vi run.sh
 
 ```bash
 docker pull nginx:1.30.7-alpine
-docker pull protopie/enterprise-onpremises:web-16.6.1
+docker pull protopie/enterprise-onpremises:web-16.6.2
 docker pull protopie/enterprise-onpremises:api-16.6.2
 docker pull postgres:10.5-alpine
 
 docker save -o nginx_1.30.7-alpine.tar nginx:1.30.7-alpine
-docker save -o web_latest.tar protopie/enterprise-onpremises:web-16.6.1
+docker save -o web_latest.tar protopie/enterprise-onpremises:web-16.6.2
 docker save -o api_latest.tar protopie/enterprise-onpremises:api-16.6.2
 docker save -o postgres_10.5-alpine.tar postgres:10.5-alpine
 ```
